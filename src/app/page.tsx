@@ -1,6 +1,7 @@
 import Hero from "@/components/sections/Hero";
 import ProblemMission from "@/components/sections/ProblemMission";
 import Values from "@/components/sections/Values";
+import Segments from "@/components/sections/Segments";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <ProblemMission />
       <Values />
+      <Segments />
     </main>
   );
 }
