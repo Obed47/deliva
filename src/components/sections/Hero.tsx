@@ -16,7 +16,6 @@ export default function Hero() {
 
         <div className="relative h-[340px] sm:h-[440px] lg:h-[540px]">
           <HeroDotPattern />
-          <div className="absolute left-1/2 top-1/2 aspect-square h-[78%] -translate-x-[42%] -translate-y-1/2 rounded-full bg-carmin" />
           <MediaSlot
             src="/images/hero-home.jpg"
             alt="Livreur Deliva"
