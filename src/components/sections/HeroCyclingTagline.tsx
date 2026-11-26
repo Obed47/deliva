@@ -26,9 +26,9 @@ export default function HeroCyclingTagline() {
   }, [reducedMotion]);
 
   return (
-    <p className="mt-4 flex items-center gap-2 text-base font-medium text-white/90">
+    <p className="mt-4 flex items-center gap-2 text-base font-medium text-navy/80">
       <span aria-hidden="true">
-        Deliva, c&apos;est <span ref={wordRef} className="font-semibold text-white" />
+        Deliva, c&apos;est <span ref={wordRef} className="font-semibold text-carmin" />
       </span>
       <span className="sr-only">Deliva, c&apos;est rapide, transparent et fiable.</span>
     </p>

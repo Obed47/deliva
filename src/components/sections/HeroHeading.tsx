@@ -18,15 +18,15 @@ export default function HeroHeading({ eyebrow, title, subtitle }: HeroHeadingPro
       transition={{ duration: 0.6, ease: "easeOut" }}
       className="max-w-2xl"
     >
-      <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/70">
+      <p className="text-sm font-semibold uppercase tracking-[0.2em] text-carmin">
         {eyebrow}
       </p>
-      <h1 className="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
+      <h1 className="mt-4 text-4xl font-extrabold leading-tight text-navy sm:text-5xl lg:text-6xl">
         {title}
       </h1>
-      <p className="mt-6 text-lg text-white/80">{subtitle}</p>
+      <p className="mt-6 text-lg text-navy/70">{subtitle}</p>
       <HeroCyclingTagline />
-      <DownloadButtons className="mt-8" />
+      <DownloadButtons className="mt-8" variant="carmin" />
     </motion.div>
   );
 }

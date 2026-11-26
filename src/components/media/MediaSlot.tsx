@@ -12,6 +12,8 @@ interface MediaSlotProps {
   priority?: boolean;
   className?: string;
   kenBurns?: boolean;
+  /** "cover" (default): fills the box, cropping as needed. "contain": fits the whole image inside, for transparent cutouts meant to sit over other elements. */
+  fit?: "cover" | "contain";
 }
 
 export default function MediaSlot({
@@ -22,6 +24,7 @@ export default function MediaSlot({
   priority,
   className,
   kenBurns,
+  fit = "cover",
 }: MediaSlotProps) {
   const exists = fs.existsSync(path.join(process.cwd(), "public", src));
 
@@ -33,9 +36,23 @@ export default function MediaSlot({
           alt={alt}
           fill
           sizes="100vw"
-          className={cn("object-cover", kenBurns && "animate-ken-burns")}
+          className={cn(
+            fit === "contain" ? "object-contain" : "object-cover",
+            kenBurns && "animate-ken-burns",
+          )}
           priority={priority}
         />
+      </div>
+    );
+  }
+
+  if (fit === "contain") {
+    return (
+      <div className={cn("relative flex items-center justify-center", aspectClassName, className)}>
+        <div className="flex flex-col items-center gap-2 rounded-2xl border-2 border-dashed border-navy/20 bg-white/70 px-6 py-8 text-center">
+          <ImageIcon className="h-8 w-8 text-navy/40" aria-hidden="true" />
+          <span className="text-xs text-navy/50">{label}</span>
+        </div>
       </div>
     );
   }
