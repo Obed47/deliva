@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import DownloadButtons from "@/components/brand/DownloadButtons";
+import HeroCyclingTagline from "@/components/sections/HeroCyclingTagline";
 
 interface HeroHeadingProps {
   eyebrow: string;
@@ -24,6 +25,7 @@ export default function HeroHeading({ eyebrow, title, subtitle }: HeroHeadingPro
         {title}
       </h1>
       <p className="mt-6 text-lg text-white/80">{subtitle}</p>
+      <HeroCyclingTagline />
       <DownloadButtons className="mt-8" />
     </motion.div>
   );

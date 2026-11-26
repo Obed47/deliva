@@ -11,6 +11,7 @@ interface MediaSlotProps {
   aspectClassName: string;
   priority?: boolean;
   className?: string;
+  kenBurns?: boolean;
 }
 
 export default function MediaSlot({
@@ -20,6 +21,7 @@ export default function MediaSlot({
   aspectClassName,
   priority,
   className,
+  kenBurns,
 }: MediaSlotProps) {
   const exists = fs.existsSync(path.join(process.cwd(), "public", src));
 
@@ -31,7 +33,7 @@ export default function MediaSlot({
           alt={alt}
           fill
           sizes="100vw"
-          className="object-cover"
+          className={cn("object-cover", kenBurns && "animate-ken-burns")}
           priority={priority}
         />
       </div>

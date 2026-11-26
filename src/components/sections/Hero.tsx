@@ -11,6 +11,7 @@ export default function Hero() {
         label="Photo hero — livreur Deliva en ville"
         aspectClassName="absolute inset-0"
         priority
+        kenBurns
       />
       <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-navy/40" />
 

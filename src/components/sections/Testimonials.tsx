@@ -2,13 +2,15 @@
 import { User } from "lucide-react";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
+import ParticlesBackground from "@/components/effects/ParticlesBackground";
 
 const PLACEHOLDER_COUNT = 3;
 
 export default function Testimonials() {
   return (
-    <section className="bg-white py-20 sm:py-28">
-      <Container>
+    <section className="relative overflow-hidden bg-white py-20 sm:py-28">
+      <ParticlesBackground />
+      <Container className="relative z-10">
         <SectionHeading eyebrow="Ils en parlent" title="Ce que disent nos utilisateurs" />
 
         <div className="mt-12 grid gap-8 md:grid-cols-3">

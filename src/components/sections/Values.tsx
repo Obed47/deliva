@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ShieldCheck, Eye, Zap, type LucideIcon } from "lucide-react";
 import Container from "@/components/layout/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
+import ParticlesBackground from "@/components/effects/ParticlesBackground";
 
 interface Value {
   icon: LucideIcon;
@@ -31,8 +32,9 @@ const VALUES: Value[] = [
 
 export default function Values() {
   return (
-    <section className="bg-white py-20 sm:py-28">
-      <Container>
+    <section className="relative overflow-hidden bg-white py-20 sm:py-28">
+      <ParticlesBackground />
+      <Container className="relative z-10">
         <SectionHeading
           eyebrow="Nos valeurs"
           title="Ce qui guide chaque livraison"
