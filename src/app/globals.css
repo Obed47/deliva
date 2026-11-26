@@ -36,3 +36,100 @@ body {
     animation: none;
   }
 }
+
+/* Hero speed lines — continuous right-to-left motion streaks behind the rider */
+.speed-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background-repeat: repeat-x;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.speed-line-1 {
+  top: 14%;
+  height: 3px;
+  background-image: repeating-linear-gradient(
+    to left,
+    var(--color-carmin) 0,
+    var(--color-carmin) 70px,
+    transparent 70px,
+    transparent 220px
+  );
+  background-size: 220px 3px;
+  animation-name: speed-line-scroll-220;
+  animation-duration: 2.4s;
+  opacity: 0.8;
+}
+
+.speed-line-2 {
+  top: 36%;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to left,
+    #ffffff 0,
+    #ffffff 36px,
+    transparent 36px,
+    transparent 140px
+  );
+  background-size: 140px 2px;
+  animation-name: speed-line-scroll-140;
+  animation-duration: 1.5s;
+  opacity: 0.18;
+}
+
+.speed-line-3 {
+  top: 60%;
+  height: 4px;
+  background-image: repeating-linear-gradient(
+    to left,
+    var(--color-carmin) 0,
+    var(--color-carmin) 120px,
+    transparent 120px,
+    transparent 300px
+  );
+  background-size: 300px 4px;
+  animation-name: speed-line-scroll-300;
+  animation-duration: 3.2s;
+  opacity: 0.6;
+}
+
+.speed-line-4 {
+  top: 82%;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to left,
+    #ffffff 0,
+    #ffffff 24px,
+    transparent 24px,
+    transparent 120px
+  );
+  background-size: 120px 2px;
+  animation-name: speed-line-scroll-120;
+  animation-duration: 1.2s;
+  opacity: 0.15;
+}
+
+@keyframes speed-line-scroll-120 {
+  from { background-position-x: 0; }
+  to { background-position-x: -120px; }
+}
+@keyframes speed-line-scroll-140 {
+  from { background-position-x: 0; }
+  to { background-position-x: -140px; }
+}
+@keyframes speed-line-scroll-220 {
+  from { background-position-x: 0; }
+  to { background-position-x: -220px; }
+}
+@keyframes speed-line-scroll-300 {
+  from { background-position-x: 0; }
+  to { background-position-x: -300px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .speed-line {
+    animation: none;
+  }
+}
