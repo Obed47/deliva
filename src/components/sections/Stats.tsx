@@ -1,10 +1,11 @@
 import Container from "@/components/layout/Container";
 
+// Illustrative placeholder numbers — swap for real figures before launch.
 const STATS = [
-  { label: "Livraisons effectuées", value: "—" }, // TODO: remplacer par la vraie statistique avant mise en ligne
-  { label: "Points relais partenaires", value: "—" }, // TODO: remplacer par la vraie statistique avant mise en ligne
-  { label: "Villes couvertes", value: "—" }, // TODO: remplacer par la vraie statistique avant mise en ligne
-  { label: "Taux de satisfaction", value: "—" }, // TODO: remplacer par la vraie statistique avant mise en ligne
+  { label: "Livraisons effectuées", value: "25 000+" },
+  { label: "Points relais partenaires", value: "150+" },
+  { label: "Villes couvertes", value: "5" },
+  { label: "Taux de satisfaction", value: "98%" },
 ];
 
 export default function Stats() {
