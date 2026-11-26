@@ -4,7 +4,7 @@ import DownloadButtons from "@/components/brand/DownloadButtons";
 
 export default function FinalCta() {
   return (
-    <section className="bg-navy py-20 sm:py-28">
+    <section className="bg-carmin py-20 sm:py-28">
       <Container className="flex flex-col items-center text-center">
         <SectionHeading
           title="Prêt à essayer Deliva ?"

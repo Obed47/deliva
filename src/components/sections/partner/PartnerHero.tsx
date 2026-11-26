@@ -14,7 +14,7 @@ export default function PartnerHero() {
       <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-navy/40" />
 
       <Container className="relative max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-carmin">
+        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/70">
           Rejoignez le réseau
         </p>
         <h1 className="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl">

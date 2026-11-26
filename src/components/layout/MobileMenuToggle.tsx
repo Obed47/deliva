@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import DownloadButtons from "@/components/brand/DownloadButtons";
 
 const NAV_LINKS = [
   { href: "/", label: "Accueil" },
@@ -36,6 +37,7 @@ export default function MobileMenuToggle() {
               {link.label}
             </Link>
           ))}
+          <DownloadButtons className="mt-2" />
         </div>
       )}
     </div>

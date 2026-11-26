@@ -13,11 +13,12 @@ export default function SectionHeading({
 }: SectionHeadingProps) {
   const titleColor = light ? "text-white" : "text-navy";
   const subtitleColor = light ? "text-white/80" : "text-navy/70";
+  const eyebrowColor = light ? "text-white/70" : "text-carmin";
 
   return (
     <div>
       {eyebrow && (
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-carmin">
+        <p className={`text-sm font-semibold uppercase tracking-[0.2em] ${eyebrowColor}`}>
           {eyebrow}
         </p>
       )}

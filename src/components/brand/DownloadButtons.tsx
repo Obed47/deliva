@@ -11,9 +11,9 @@ export default function DownloadButtons({ className = "" }: DownloadButtonsProps
         href="#"
         rel="noopener noreferrer"
         aria-label="Télécharger Deliva sur l'App Store"
-        className="flex items-center gap-2 rounded-xl bg-navy px-4 py-2 text-white transition hover:bg-navy/90"
+        className="flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-navy shadow-sm transition hover:bg-white/90"
       >
-        <FaApple className="h-6 w-6 shrink-0" aria-hidden="true" />
+        <FaApple className="h-6 w-6 shrink-0 text-carmin" aria-hidden="true" />
         <span className="flex flex-col leading-tight text-left">
           <span className="text-[0.65rem]">Télécharger sur l&apos;</span>
           <span className="text-sm font-semibold">App Store</span>
@@ -23,9 +23,9 @@ export default function DownloadButtons({ className = "" }: DownloadButtonsProps
         href="#"
         rel="noopener noreferrer"
         aria-label="Télécharger Deliva sur Google Play"
-        className="flex items-center gap-2 rounded-xl bg-navy px-4 py-2 text-white transition hover:bg-navy/90"
+        className="flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-navy shadow-sm transition hover:bg-white/90"
       >
-        <FaGooglePlay className="h-5 w-5 shrink-0" aria-hidden="true" />
+        <FaGooglePlay className="h-5 w-5 shrink-0 text-carmin" aria-hidden="true" />
         <span className="flex flex-col leading-tight text-left">
           <span className="text-[0.65rem]">Disponible sur</span>
           <span className="text-sm font-semibold">Google Play</span>

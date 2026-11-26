@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Image from "next/image";
 import { ImageIcon } from "lucide-react";
+import { cn } from "@/lib/cn";
 
 interface MediaSlotProps {
   src: string;
@@ -18,13 +19,13 @@ export default function MediaSlot({
   label,
   aspectClassName,
   priority,
-  className = "",
+  className,
 }: MediaSlotProps) {
   const exists = fs.existsSync(path.join(process.cwd(), "public", src));
 
   if (exists) {
     return (
-      <div className={`relative overflow-hidden ${aspectClassName} ${className}`}>
+      <div className={cn("relative overflow-hidden", aspectClassName, className)}>
         <Image
           src={src}
           alt={alt}
@@ -39,7 +40,11 @@ export default function MediaSlot({
 
   return (
     <div
-      className={`relative flex flex-col items-center justify-center gap-3 overflow-hidden bg-gradient-to-br from-navy to-carmin px-6 text-center ${aspectClassName} ${className}`}
+      className={cn(
+        "relative flex flex-col items-center justify-center gap-3 overflow-hidden bg-gradient-to-br from-navy to-carmin px-6 text-center",
+        aspectClassName,
+        className,
+      )}
     >
       <ImageIcon className="h-8 w-8 text-offwhite/70" aria-hidden="true" />
       <span className="text-xs text-offwhite/70">{label}</span>

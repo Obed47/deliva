@@ -42,8 +42,8 @@ export default function Values() {
           {VALUES.map(({ icon: Icon, title, body }, index) => (
             <motion.div
               key={title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ y: 24 }}
+              whileInView={{ y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
               className="rounded-2xl border border-navy/10 bg-offwhite p-8"
