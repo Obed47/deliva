@@ -17,7 +17,9 @@ export default function ParticlesBackground() {
       fpsLimit: 60,
       particles: {
         number: { value: 30, density: { enable: true, width: 1200, height: 800 } },
-        color: { value: ["#AD122A", "#0E1F2B"] },
+        paint: {
+          color: { value: ["#AD122A", "#0E1F2B"] },
+        },
         opacity: { value: 0.15 },
         size: { value: { min: 1, max: 3 } },
         move: {
@@ -28,7 +30,6 @@ export default function ParticlesBackground() {
           straight: false,
           outModes: { default: "out" },
         },
-        links: { enable: false },
       },
       detectRetina: true,
     }),
